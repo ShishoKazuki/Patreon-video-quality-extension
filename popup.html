@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Patreon Video Quality</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>Patreon Video Quality</h1>
+  </div>
+
+  <div class="content">
+    <label for="quality">Force resolution</label>
+    <select id="quality">
+      <option value="auto">Auto (default)</option>
+      <option value="1080">1080p</option>
+      <option value="720">720p</option>
+      <option value="480">480p</option>
+      <option value="360">360p</option>
+      <option value="240">240p</option>
+    </select>
+    <button id="save">Apply and reload</button>
+    <p class="hint">Reloads the active Patreon tab so the new setting takes effect immediately.</p>
+    <div id="status" class="status"></div>
+
+    <details class="guide">
+      <summary>How it works / quick guide</summary>
+      <ol>
+        <li>Pick a resolution above (e.g. 1080p) instead of Auto.</li>
+        <li>Click "Apply and reload" on a Patreon tab.</li>
+        <li>Open a post's video — it will load directly at that resolution.</li>
+        <li>The chosen quality stays forced even on a slow connection: it will buffer rather than silently drop to a lower resolution.</li>
+        <li>Switch back to "Auto" any time to restore Patreon's normal automatic quality.</li>
+      </ol>
+    </details>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#0d0d0d"/>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="none" stroke="#fb923c" stroke-width="4"/>
+  <!-- Letter P built from simple shapes so it rasterizes identically everywhere -->
+  <rect x="40" y="30" width="16" height="68" rx="3" fill="#fb923c"/>
+  <path d="M56 30 H74 A20 20 0 0 1 74 70 H56 Z" fill="#fb923c"/>
+  <path d="M56 44 H72 A6 6 0 0 1 72 56 H56 Z" fill="#0d0d0d"/>
+</svg>

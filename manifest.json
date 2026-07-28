@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Patreon Video Quality",
+  "version": "1.0.0",
+  "description": "Force a fixed video resolution on Patreon videos.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["*://*.patreon.com/*"],
+  "action": {
+    "default_title": "Patreon Video Quality",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.patreon.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["*://*.patreon.com/*"],
+      "js": ["inject.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    }
+  ]
+}
